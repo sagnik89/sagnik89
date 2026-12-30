@@ -11,7 +11,7 @@
 
 ## What I've worked on
 - Web and API penetration testing as an intern at Trinetlayer
-- H&L Labs, a set of vulnerable web app challenges
+- Independent Vulnerable Web Apps (IVWA)— self-contained intentionally vulnerable labs for learning web security by doing.
 - An SSH honeypot with a threat intelligence dashboard
 - Playing CTFs and designing CTF challenges
 
